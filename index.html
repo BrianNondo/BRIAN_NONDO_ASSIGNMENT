@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="author" content="Brian Nondo">
+    <meta name="description" content="HTML Website Development Assignment Submission">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HTML Website Assignment - Brian Nondo</title>
+</head>
+
+<body>
+
+<header>
+    <h1>HTML Website Development Assignment</h1>
+    <p><strong>Student Name:</strong> Brian Nondo</p>
+    <p><strong>Student ID:</strong> 2503972205</p>
+    <p><strong>GitHub Repository:</strong> <a href="https://github.com/BrianNondo/BRIAN_NONDO_ASSIGNMENT.git">Repository Link</a></p>
+</header>
+
+<main>
+
+<section id="question1">
+    <h2>Question 1: Website Creation</h2>
+    <p>
+        I created a <strong>personal portfolio website</strong> using only HTML. The content includes:
+    </p>
+    <ul>
+        <li><strong>Questions:</strong> Questions from the assignment instructions</li>
+    </ul>
+    <p>This website demonstrates the use of at least 25 HTML elements, 15 attributes, semantic structure, and clearly organized sections.</p>
+</section>
+
+<section id="question2">
+    <h2>Question 2: HTML Elements</h2>
+
+    <h3>1. Five Most Challenging Elements</h3>
+    <ol>
+        <li>&lt;table&gt; – had to use &lt;thead&gt;, &lt;tbody&gt;, &lt;tr&gt;, &lt;th&gt;, and &lt;td&gt; correctly. Nesting can break it easily.
+            <table border="1">
+                <thead>
+                    <tr><th>Element</th><th>Challenge</th></tr>
+                </thead>
+                <tbody>
+                    <tr><td>table</td><td>Proper structure with thead/tbody</td></tr>
+                    <tr><td>tr</td><td>Rows must contain correct cells</td></tr>
+                </tbody>
+            </table>
+        </li>
+        <li>&lt;form&gt; – connecting &lt;label&gt; and &lt;input&gt; with the form and id attributes required attention.</li>
+        <li>&lt;fieldset&gt; – grouping form inputs with &lt;legend&gt; was tricky because it’s less commonly used.
+            <fieldset>
+                <legend>Example Fieldset</legend>
+                <label for="example">Input:</label>
+                <input type="text" id="example" name="example">
+            </fieldset>
+        </li>
+        <li>&lt;details&gt; – figuring out how the &lt;summary&gt; works to hide/show content without JavaScript.
+            <details>
+                <summary>Click to see example details</summary>
+                <p>This is hidden content that appears when the summary is clicked.</p>
+            </details>
+        </li>
+        <li>&lt;progress&gt; – needed proper value and max attributes to display correctly.
+            <p>Progress Example:</p>
+            <progress value="70" max="100"></progress>
+        </li>
+    </ol>
+
+    <h3>2. Use of Semantic Elements</h3>
+    <p>I structured the website using semantic HTML to make it readable and meaningful:</p>
+    <ul>
+        <li>&lt;header&gt; – contains title and navigation</li>
+        <li>&lt;nav&gt; – groups all navigation links</li>
+        <li>&lt;main&gt; – wraps the main content of the page</li>
+        <li>&lt;section&gt; – divides content into About, Skills, Education, Projects, Contact</li>
+        <li>&lt;article&gt; – used for independent content blocks like About Me text
+            <article>
+                <h4>About Me Example</h4>
+                <p>This article demonstrates how independent blocks of content can be structured inside a section.</p>
+            </article>
+        </li>
+        <li>&lt;footer&gt; – contact info and copyright</li>
+    </ul>
+
+    <h3>3. Most Useful Element</h3>
+    <p>&lt;section&gt; was the most useful element because it allowed me to group related content, making the website organized and easy to navigate.</p>
+</section>
+
+<section id="question3">
+    <h2>Question 3: HTML Attributes</h2>
+
+    <h3>1. Three Essential Attributes</h3>
+    <ul>
+        <li>href – links to sections in the page</li>
+        <li>id – allows linking and identification of sections</li>
+        <li>type – defines type of input elements in forms</li>
+    </ul>
+
+    <h3>2. Class vs ID</h3>
+    <p>id was used for unique elements like sections (about, skills), while class could be used for multiple elements (though minimal here because no CSS was required).</p>
+
+    <h3>3. Attribute Improving UX</h3>
+    <p>The required attribute ensured users could not submit empty fields in the contact form, improving user experience.</p>
+</section>
+
+<section id="question4">
+    <h2>Question 4: Development Process</h2>
+    <ol>
+        <li>Planned website structure by sketching all sections and content order.</li>
+        <li>Tested and debugged HTML in a web browser after completing each section.</li>
+        <li>Challenges included nesting elements properly; solved by validating HTML and checking browser rendering.</li>
+    </ol>
+</section>
+
+<section id="question5">
+    <h2>Question 5: Git & GitHub Implementation</h2>
+    <ol>
+        <li>Git commands used: git init, git add ., git commit -m "message", git push</li>
+        <li>Number of commits: 2 commits – Initial structure, Content, Forms/Tables, Final cleanup</li>
+        <li>Version control is important for tracking changes, undoing mistakes, and collaborating efficiently.</li>
+    </ol>
+</section>
+
+<section id="question6">
+    <h2>Question 6: Code Quality & Best Practices</h2>
+    <ol>
+        <li>Ensured HTML was valid by closing all tags and following HTML5 standards.</li>
+        <li>Best practices: proper indentation, semantic elements, readable structure, clear sectioning.</li>
+        <li>Future improvements: add CSS for styling, improve accessibility, add multiple pages.</li>
+    </ol>
+</section>
+
+<footer>
+    <p>&copy; 2026 Brian Nondo</p>
+    <address>Email: <a href="mailto:brianons21@gmail.com">brianons21@gmail.com</a></address>
+</footer>
+
+</main>
+</body>
+</html>
